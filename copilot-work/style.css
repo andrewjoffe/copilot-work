@@ -1,10 +1,16 @@
-.wrap{max-width:1300px}
-.link-bar{background:#2f00ff}
-.header-bar{background:#f8634a}
+.hub-body{background:#0f1115;color:#d7dbe3}
+.wrap{max-width:1100px}
+.hub-wrap{background:#181c23;border:1px solid #2a313d}
+.link-bar,.header-bar,.footer-bar{background:#212734;color:#e7ebf3}
 .main-row{min-height:0}
-.aside-left{background:#ffe100}
-.content{background:#52ade1;line-height:1.2}
-.aside-right{background:#e75db1}
-.footer-bar{background:#9aee8f}
-.hero-text{font-size:clamp(1.25rem,6vw,2.8rem)}
-@media (min-width:768px){.main-row{min-height:540px}}
+.aside-left,.aside-right{background:#141821;color:#98a2b3}
+.content{background:#1c2230}
+.game-card{background:#0f141f;border:1px solid #2c3647;color:#d7dbe3}
+.game-card:hover{border-color:#5e7aff;color:#fff}
+canvas{width:100%;max-width:760px;height:auto;background:#0b0f17;border:1px solid #2c3647;display:block;margin:auto}
+.table-box{max-width:760px;margin:auto;background:#0f141f;border:1px solid #2c3647}
+.cards{display:flex;flex-wrap:wrap;gap:6px;min-height:42px}
+.card-chip{background:#e9eef7;color:#111;padding:4px 8px;border-radius:4px;font-weight:700;font-size:.85rem}
+.hidden-chip{background:#384151;color:#c9d3e4}
+.btn-row .btn{min-width:82px}
+@media (min-width:768px){.main-row{min-height:520px}}
