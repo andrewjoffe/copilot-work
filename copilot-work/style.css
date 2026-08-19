@@ -1,0 +1,10 @@
+.wrap{max-width:1300px}
+.link-bar{background:#2f00ff}
+.header-bar{background:#f8634a}
+.main-row{min-height:0}
+.aside-left{background:#ffe100}
+.content{background:#52ade1;line-height:1.2}
+.aside-right{background:#e75db1}
+.footer-bar{background:#9aee8f}
+.hero-text{font-size:clamp(1.25rem,6vw,2.8rem)}
+@media (min-width:768px){.main-row{min-height:540px}}
