@@ -18,7 +18,13 @@
           <canvas id="skeet" width="760" height="420"></canvas>
           <p class="text-center mt-2 mb-0 small">Move mouse to aim, click to shoot, press Space for a new disc</p>
         </main>
-        <aside class="col-12 col-md-2 aside-right text-center fw-bold p-2">Hit The Disc</aside>
+        <aside class="col-12 col-md-2 aside-right text-center fw-bold p-2">
+          <div class="small mb-2">Hit The Disc</div>
+          <div id="ammoInfo" class="small mb-2">Mag: 4/4</div>
+          <div class="ammo-dots mb-2" id="ammoDots">||||</div>
+          <div id="reloadInfo" class="small text-warning"></div>
+          <div class="reload-track mt-1"><div id="reloadBar" class="reload-bar"></div></div>
+        </aside>
       </div>
       <div class="footer-bar text-center fw-bold py-2" id="skeetStats">Hits 0 | Misses 0</div>
     </div>

@@ -13,4 +13,7 @@ canvas{width:100%;max-width:760px;height:auto;background:#0b0f17;border:1px soli
 .card-chip{background:#e9eef7;color:#111;padding:4px 8px;border-radius:4px;font-weight:700;font-size:.85rem}
 .hidden-chip{background:#384151;color:#c9d3e4}
 .btn-row .btn{min-width:82px}
+.ammo-dots{letter-spacing:2px;color:#e7ebf3}
+.reload-track{height:8px;background:#2a313d;border-radius:999px;overflow:hidden}
+.reload-bar{height:100%;width:0;background:#f0b34a}
 @media (min-width:768px){.main-row{min-height:520px}}
